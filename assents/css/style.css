@@ -1,0 +1,412 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+nav{
+    width: 100%;
+    padding: 1.5rem 5%;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    font-family: 'Minecraftia', sans-serif;
+
+    position: relative;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 1.8rem;
+    font-weight: 700;
+
+    color: #d3d3d3;
+
+    letter-spacing: 1px;
+
+    margin-right: auto;
+}
+
+.logo img{
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h1{
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.nav-links{
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+
+    gap: 2rem;
+
+    margin-right: 30px;
+}
+
+.nav-links li a{
+    position: relative;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    color: #D3D3D3;
+
+    transition: 0.3s;
+}
+
+.nav-links li a::after{
+    content: "";
+
+    background-color: #477A1E;
+
+    height: 3px;
+    width: 0%;
+
+    display: block;
+
+    margin: 0 auto;
+
+    transition: 0.3s;
+}
+
+.nav-links li a:hover::after{
+    width: 100%;
+}
+
+.nav-links li a:hover{
+    color: #477A1E;
+    text-shadow: 0 0 10px #477A1E;
+}
+.status-bar {
+    max-width: 450px; 
+    width: 90%; 
+    margin: 15px auto 0 auto; 
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px; 
+    border: 1px solid rgba(255, 255, 255, 0.08); 
+    background: rgba(255, 255, 255, 0.03); 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.status-bar p {
+    font-family: 'Minecraftia', sans-serif;
+    font-size: 0.85rem;
+    color: #D3D3D3;
+    letter-spacing: 1px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    top: 95px;
+}
+
+.status-bar strong {
+    color: #477A1E;
+    font-weight: normal;
+    text-shadow: 0 0 8px #477A1E;
+}
+
+.ping-icon {
+    width: 8px;
+    height: 8px;
+    background-color: #477A1E;
+    border-radius: 50%;
+    box-shadow: 0 0 8px #477A1E;
+    display: inline-block;
+    animation: pulse-ping 2s infinite ease-in-out;
+}
+
+@keyframes pulse-ping {
+    0% { opacity: 0.4; transform: scale(0.9); }
+    50% { opacity: 1; transform: scale(1.1); }
+    100% { opacity: 0.4; transform: scale(0.9); }
+}
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6rem; 
+    background-color: black;
+    padding: 2rem 8%; 
+    min-height: calc(100vh - 95px); 
+}
+.home-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+.home .home-content h1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+
+}
+.home-content p {
+    max-width: 550px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #D3D3D3;
+    margin-top: 15px;}
+.home-content a{
+    text-decoration: none;
+}
+span{
+    color: #477A1E;
+}
+
+
+.home-img img{
+    position: relative;
+    width: 32vw;
+    box-shadow: 0 0 25px solid #477A1E;
+    cursor: pointer;
+    transition: 0.2s linear;
+}
+.home-img img:hover{
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+.btn-home {
+    position: relative;
+    width: 460px;
+    max-width: 460px; 
+    height: 75px; 
+    margin: 25px 0 0 0; 
+    border: none;
+    border-radius: 14px;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+    --spin-duration: 4000ms;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.btn-home span{
+    position: relative;
+    z-index: 20;
+
+    color: white;
+
+    font-size: 1.2rem;
+    font-weight: bold;
+
+    font-family: 'Minecraftia', sans-serif;
+
+    letter-spacing: 1px;
+}
+.discord-pixel{
+    width: 28px;
+    
+    image-rendering: pixelated;
+
+    position: relative;
+    z-index: 20;
+}
+.discord-icon{
+    width: 22px;
+    height: 22px;
+
+    position: relative;
+    z-index: 20;
+
+    fill: white;
+}
+
+.effect-layer{
+    position: absolute;
+    inset: 0;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    pointer-events: none;
+}
+
+.outer-glow{
+    filter: blur(25px);
+    opacity: 0.7;
+
+    transform: scale(1.2);
+}
+
+.outer-glow::after {
+    content: '';
+
+    position: absolute;
+
+    width: 200%;
+    height: 200%;
+
+    top: -50%;
+    left: -50%;
+
+    background: conic-gradient(
+        from 60deg,
+        transparent,
+        #477A1E,
+        transparent,
+        transparent,
+        #477A1E,
+        transparent
+    );
+
+    animation: spin var(--spin-duration) linear infinite;
+}
+
+.dark-layer::after{
+    content: '';
+
+    position: absolute;
+
+    width: 200%;
+    height: 200%;
+
+    top: -50%;
+    left: -50%;
+
+    background: conic-gradient(
+        from 82deg,
+        transparent,
+        #02701a,
+        transparent,
+        transparent,
+        rgb(13, 139, 13),
+        transparent
+    );
+
+    animation: spin var(--spin-duration) linear infinite;
+}
+
+.bright-layer::after{
+    content: '';
+
+    position: absolute;
+
+    width: 200%;
+    height: 200%;
+
+    top: -50%;
+    left: -50%;
+
+    background: conic-gradient(
+        from 83deg,
+        transparent,
+        #25ba39,
+        transparent,
+        transparent,
+        rgb(22, 137, 22),
+        transparent
+    );
+
+    filter: brightness(1.5);
+
+    animation: spin var(--spin-duration) linear infinite;
+}
+
+.primary-border{
+    position: absolute;
+
+    inset: 2px;
+
+    border-radius: 12px;
+
+    background: #0a0a0b;
+
+    z-index: 1;
+}
+
+@keyframes spin{
+    to{
+        transform: rotate(360deg);
+    }
+}
+@media(max-width: 768px){
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+        padding: 0;
+        margin-right: 0; 
+    }
+
+    .home {
+        flex-direction: column;
+        gap: 2rem; 
+        padding: 2rem 5%;
+        text-align: center;
+    }
+
+    .home-content {
+        align-items: center; 
+    }
+
+    .home .home-content h1 {
+        font-size: 3rem; 
+        text-align: center;
+    }
+
+    .home-content p {
+        font-size: 0.95rem;
+        text-align: center; 
+        margin-top: 10px;
+    }
+
+    .home-img img {
+        width: 60vw; 
+        max-width: 280px; 
+    }
+
+    .btn-home {
+        width: 100%; 
+        max-width: 320px; 
+        height: 60px; 
+        margin: 20px auto 0 auto; 
+    }
+
+    .btn-home span {
+        font-size: 1rem; 
+    }
+}

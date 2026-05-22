@@ -1,0 +1,343 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+nav{
+    width: 100%;
+    padding: 1.5rem 5%;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    font-family: 'Minecraftia', sans-serif;
+
+    position: relative;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    font-size: 1.8rem;
+    font-weight: 700;
+
+    color: #d3d3d3;
+
+    letter-spacing: 1px;
+
+    margin-right: auto;
+}
+
+.logo img{
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo h1{
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.nav-links{
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+
+    gap: 2rem;
+
+    margin-right: 30px;
+}
+
+.nav-links li a{
+    position: relative;
+
+    font-size: 1rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    color: #D3D3D3;
+
+    transition: 0.3s;
+}
+
+.nav-links li a::after{
+    content: "";
+
+    background-color: #477A1E;
+    height: 3px;
+    width: 0%;
+
+    display: block;
+
+    margin: 0 auto;
+
+    transition: 0.3s;
+}
+
+.nav-links li a:hover::after{
+    width: 100%;
+}
+
+.nav-links li a:hover{
+    color: #477A1E;
+    text-shadow: 0 0 10px #477A1E;
+}
+
+.catalogo{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+.titulo{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo h1{
+    font-size: 2.5rem;
+    color: #477A1E;
+
+    font-family: 'Minecraftia', sans-serif;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+}
+.titulo h1 img{
+    width: 120px;
+    height: 120px;
+
+    object-fit: contain;
+}
+
+.titulo p{
+    margin-top: 15px;
+    color: #9e9e9e;
+}
+
+.categorias{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.categorias a{
+    background: #111;
+    color: white;
+    border: 2px solid #1f1f1f;
+    padding: 12px 22px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Minecraftia', sans-serif;
+    width: auto;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.categorias a:hover{
+    transform: translateY(-3px);
+    border-color: #477A1E;
+}
+
+.categorias .ativo{
+    background: #477A1E;
+    color: black;
+    border-color: #477A1E;
+    box-shadow: 0 0 15px #477A1E;
+}
+
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
+    gap: 25px;
+    justify-content: center; 
+    max-width: 1300px;
+    margin: auto;
+    width: 100%; 
+}
+
+.card{
+    background: #0d0d0d;
+    border: 1px solid #1f1f1f;
+    border-radius: 20px;
+    padding: 20px;
+    transition: 0.3s;
+    max-width: 320px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    border-color:#477A1E;
+    box-shadow:
+    0 0 15px rgba(66,255,0,0.4),
+    0 0 30px rgba(66,255,0,0.2);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.card h2{
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    font-family: 'Minecraftia', sans-serif;
+}
+
+.card p{
+    color: #477A1E;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.card .btn-doar{
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #1b1b1b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: 'Minecraftia', sans-serif;
+    text-decoration: none;
+    text-align: center;
+}
+
+.card .btn-doar:hover{
+    background: #477A1E;
+    color: black;
+    box-shadow: 0 0 15px #477A1E;
+}
+
+/* RESPONSIVO */
+@media(max-width: 768px){
+    nav{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo{
+        margin-right: 0;
+    }
+
+    .nav-links{
+        gap: 1rem;
+    }
+
+    .titulo h1{
+        font-size: 1.7rem;
+    }
+
+    .categorias a{
+        font-size: 0.7rem;
+        padding: 10px 15px;
+    }
+}
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        margin-right: 0;
+    }
+
+    .nav-links {
+        gap: 1.5rem;
+        padding: 0;
+        margin-right: 0; 
+    }
+
+    .titulo h1 {
+        font-size: 1.6rem;
+        flex-direction: column; 
+        gap: 10px;
+    }
+
+    .titulo h1 img {
+        width: 65px; 
+        height: 65px;
+    }
+
+    .categorias {
+        gap: 8px;
+    }
+
+    .categorias a {
+        font-size: 0.8rem;
+        padding: 10px 14px;
+    }
+
+    .catalogo {
+        width: 95%;
+        padding: 30px 0;
+    }
+
+    
+    .produtos {
+        grid-template-columns: repeat(2, minmax(130px, 180px)); 
+        justify-content: center;
+        gap: 15px; 
+    }
+
+    .card {
+        padding: 10px; 
+        border-radius: 12px; 
+        max-width: 100%; 
+    }
+
+    .card img {
+        margin-bottom: 10px;
+        border-radius: 10px;
+    }
+
+    .card h2 {
+        font-size: 0.85rem; 
+        margin-bottom: 8px;
+    }
+
+    .card p {
+        font-size: 0.85rem; 
+        margin-bottom: 10px;
+    }
+
+    .card .btn-doar {
+        padding: 8px;
+        font-size: 0.75rem; 
+    }
+}
